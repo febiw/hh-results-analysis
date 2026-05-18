@@ -1,0 +1,330 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "Hackney Half 2026" [ref=e4] [cursor=pointer]:
+        - /url: "#hero"
+      - generic [ref=e5]:
+        - link "Overview" [ref=e6] [cursor=pointer]:
+          - /url: "#overview"
+        - link "Distribution" [ref=e7] [cursor=pointer]:
+          - /url: "#distribution"
+        - link "Gender" [ref=e8] [cursor=pointer]:
+          - /url: "#gender"
+        - link "Categories" [ref=e9] [cursor=pointer]:
+          - /url: "#categories"
+        - link "Clubs" [ref=e10] [cursor=pointer]:
+          - /url: "#clubs"
+        - link "Insights" [ref=e11] [cursor=pointer]:
+          - /url: "#insights"
+        - link "2025 vs 2026" [ref=e12] [cursor=pointer]:
+          - /url: "#yoy"
+        - link "Search" [ref=e13] [cursor=pointer]:
+          - /url: "#search"
+  - generic [ref=e15]:
+    - paragraph [ref=e16]: DATA ANALYSIS · HACKNEY HALF MARATHON · 18 MAY 2026
+    - heading "23,645 Finishers. One Race. Every Insight." [level=1] [ref=e17]:
+      - text: 23,645 Finishers.
+      - text: One Race. Every Insight.
+    - paragraph [ref=e18]: A complete statistical breakdown of the 2026 Hackney Half Marathon — finish times, gender splits, age categories, and pace distributions, all visualised.
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: 23,645
+        - generic [ref=e22]: FINISHERS
+      - generic [ref=e23]:
+        - generic [ref=e24]: 1:58:36
+        - generic [ref=e25]: MEDIAN FINISH
+      - generic [ref=e26]:
+        - generic [ref=e27]: 12,209
+        - generic [ref=e28]: MALE
+      - generic [ref=e29]:
+        - generic [ref=e30]: 11,166
+        - generic [ref=e31]: FEMALE
+  - generic [ref=e33]:
+    - paragraph [ref=e34]: KEY STATISTICS
+    - heading "Race Overview" [level=2] [ref=e35]
+    - paragraph [ref=e36]: High-level numbers from the 2026 Hackney Half Marathon.
+    - generic [ref=e37]:
+      - generic [ref=e38]:
+        - generic [ref=e39]: 01:06:34
+        - generic [ref=e40]: WINNING TIME
+      - generic [ref=e41]:
+        - generic [ref=e42]: 5:37 /km
+        - generic [ref=e43]: MEDIAN PACE
+      - generic [ref=e44]:
+        - generic [ref=e45]: 04:28:59
+        - generic [ref=e46]: LAST FINISHER
+      - generic [ref=e47]:
+        - generic [ref=e48]: 1,346
+        - generic [ref=e49]: CLUBS REPRESENTED
+    - generic [ref=e50]:
+      - heading "Cumulative Finishers Over Time" [level=3] [ref=e51]
+      - paragraph [ref=e52]: How the field crossed the finish line — showing cumulative finisher count by chip time.
+  - generic [ref=e55]:
+    - paragraph [ref=e56]: FINISH TIME DISTRIBUTION
+    - heading "How Fast Did People Run?" [level=2] [ref=e57]
+    - paragraph [ref=e58]: The distribution of finish times across the entire field, grouped into 5-minute bins.
+    - generic [ref=e59]:
+      - heading "Finish Time Distribution" [level=3] [ref=e60]
+      - paragraph [ref=e61]: Hover any bar for exact count. The peak shows where most runners finished.
+    - generic [ref=e63]:
+      - heading "Pace Distribution (min/km)" [level=3] [ref=e64]
+      - paragraph [ref=e65]: Average pace distribution across all finishers.
+  - generic [ref=e68]:
+    - paragraph [ref=e69]: GENDER ANALYSIS
+    - heading "Men vs Women" [level=2] [ref=e70]
+    - paragraph [ref=e71]: Comparing finish time distributions and key statistics across genders.
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]: 1:51:14
+        - generic [ref=e75]: MALE MEDIAN
+      - generic [ref=e76]:
+        - generic [ref=e77]: 2:07:03
+        - generic [ref=e78]: FEMALE MEDIAN
+      - generic [ref=e79]:
+        - generic [ref=e80]: 16 min
+        - generic [ref=e81]: MEDIAN GAP
+    - generic [ref=e82]:
+      - heading "Finish Time by Gender" [level=3] [ref=e83]
+      - paragraph [ref=e84]: Overlaid distributions showing the difference in finish times between men and women.
+  - generic [ref=e87]:
+    - paragraph [ref=e88]: AGE CATEGORY BREAKDOWN
+    - heading "Performance by Age Group" [level=2] [ref=e89]
+    - paragraph [ref=e90]: Median finish times and runner counts across all age categories.
+    - generic [ref=e91]:
+      - heading "Median Finish Time by Category" [level=3] [ref=e92]
+      - paragraph [ref=e93]: How median performance varies across age groups for men and women.
+    - generic [ref=e95]:
+      - heading "Runners per Category" [level=3] [ref=e96]
+      - paragraph [ref=e97]: Field size by age group and gender.
+  - generic [ref=e100]:
+    - paragraph [ref=e101]: CLUB PERFORMANCE
+    - heading "Top Running Clubs" [level=2] [ref=e102]
+    - paragraph [ref=e103]: The fastest clubs by median finish time (minimum 5 runners) and largest club turnouts.
+    - generic [ref=e104]:
+      - heading "Fastest Clubs (min 5 runners)" [level=3] [ref=e105]
+      - paragraph [ref=e106]: Top 20 clubs ranked by median chip time.
+    - generic [ref=e108]:
+      - heading "Largest Clubs by Turnout" [level=3] [ref=e109]
+      - paragraph [ref=e110]: Top 20 clubs by number of finishers.
+  - generic [ref=e113]:
+    - paragraph [ref=e114]: STATISTICAL NARRATIVES
+    - heading "Five Stories in the Data" [level=2] [ref=e115]
+    - paragraph [ref=e116]: Beyond the headline numbers — what patterns emerge when you dig deeper into 23,645 finish times?
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]: "1"
+        - generic [ref=e120]:
+          - heading "The Round Number Effect" [level=3] [ref=e121]
+          - paragraph [ref=e122]: Do runners push harder to beat psychological time barriers?
+      - generic [ref=e123]:
+        - paragraph [ref=e124]:
+          - text: At the 2:00:00 mark,
+          - strong [ref=e125]: 22% more runners
+          - text: finish in the 2 minutes before than the 2 minutes after. At 2:30:00, the effect is even stronger —
+          - strong [ref=e126]: 42% more
+          - text: "squeeze under. This is the classic \"round number\" phenomenon: runners set mental targets at clean time barriers and dig deep to beat them. The effect is negligible at 1:45 (ratio 1.00) suggesting that barrier isn't psychologically salient for most."
+        - generic [ref=e127]:
+          - heading "Runners Just Under vs Just Over Time Barriers" [level=3] [ref=e128]
+          - paragraph [ref=e129]: For each barrier, count of runners finishing within 2 minutes before vs after. Ratio >1 means more runners push through.
+        - generic [ref=e131]:
+          - strong [ref=e132]: "Verdict:"
+          - text: The 2-hour and 2:30 barriers are real psychological targets. Runners demonstrably push harder to finish under them — a behavioural effect visible in the raw data.
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]: "2"
+        - generic [ref=e136]:
+          - heading "When Do Runners Peak?" [level=3] [ref=e137]
+          - paragraph [ref=e138]: At what age are half marathon runners fastest — and how quickly does performance decline?
+      - generic [ref=e139]:
+        - paragraph [ref=e140]:
+          - text: Male runners hit peak median performance in the
+          - strong [ref=e141]: 17-19 age group
+          - text: (1:47:36), with the large-sample peak at 25-29 (1:48:42). Women peak later — the
+          - strong [ref=e142]: 30-34 bracket
+          - text: "(2:04:54) just edges out 25-29 (2:05:12). After peak, the decline is gradual: roughly"
+          - strong [ref=e143]: 2-3 minutes per 5-year age band
+          - text: until 55+, when the curve steepens. The data suggests women maintain performance slightly longer into middle age.
+        - generic [ref=e144]:
+          - heading "Performance Curve by Age" [level=3] [ref=e145]
+          - paragraph [ref=e146]: Median finish time by age group. Lower is faster. Line chart shows the age-performance trajectory.
+        - generic [ref=e148]:
+          - strong [ref=e149]: "Verdict:"
+          - text: Peak running age is 25-34 for both genders in this dataset. The performance decline is linear and modest (~2 min per 5 years) until the late 50s, then accelerates. Running is genuinely a lifelong sport.
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - generic [ref=e152]: "3"
+        - generic [ref=e153]:
+          - heading "The Club Advantage — Real or Overstated?" [level=3] [ref=e154]
+          - paragraph [ref=e155]: Do running club members significantly outperform unattached runners?
+      - generic [ref=e156]:
+        - paragraph [ref=e157]:
+          - text: Club runners (n=3,404) have a median of
+          - strong [ref=e158]: 1:57:18
+          - text: vs
+          - strong [ref=e159]: 1:58:48
+          - text: for unattached runners (n=20,241) — a gap of just
+          - strong [ref=e160]: 1.5 minutes
+          - text: ". However, this masks a bimodal effect: club runners are overrepresented in both the fastest 10% AND the middle of the pack. The real advantage shows at the tails — the top 10% of club runners are substantially faster than the top 10% of unattached runners."
+        - generic [ref=e161]:
+          - heading "Club vs Unattached — Distribution Comparison" [level=3] [ref=e162]
+          - paragraph [ref=e163]: Normalised finish time distributions showing where club runners concentrate versus the unattached field.
+        - generic [ref=e165]:
+          - strong [ref=e166]: "Verdict:"
+          - text: The headline "club advantage" is a modest 1.5 minutes — less than most would expect. Club membership correlates with faster times at the sharp end, but for the average runner, joining a club alone won't transform your finish time. The benefit is likely in training structure and consistency rather than race-day magic.
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - generic [ref=e169]: "4"
+        - generic [ref=e170]:
+          - heading "The Gender Participation Flip" [level=3] [ref=e171]
+          - paragraph [ref=e172]: Women outnumber men overall — but where exactly does the balance shift?
+      - generic [ref=e173]:
+        - paragraph [ref=e174]:
+          - text: In the 20-24 age group,
+          - strong [ref=e175]: 61.3% of runners are women
+          - text: . In 25-29, it's still 56.6% female. But from 30-34 onwards, men dominate — and the gap widens with age (only 25% female in 65-69). There's a clear
+          - strong [ref=e176]: crossover at age 30
+          - text: ". This mirrors broader participation trends: younger women are embracing distance running at higher rates than ever, while older cohorts still reflect historical participation patterns."
+        - generic [ref=e177]:
+          - heading "Female Participation Rate by Age Group" [level=3] [ref=e178]
+          - paragraph [ref=e179]: Percentage of runners who are female in each age category. The 50% line marks gender parity.
+        - generic [ref=e181]:
+          - strong [ref=e182]: "Verdict:"
+          - text: Running is becoming a women's sport for the under-30s. The dramatic 61% female participation rate in 20-24 year olds suggests the gender gap in distance running is not just closing — it has already reversed for younger generations.
+    - generic [ref=e183]:
+      - generic [ref=e184]:
+        - generic [ref=e185]: "5"
+        - generic [ref=e186]:
+          - heading "The Inequality of Finishing Times" [level=3] [ref=e187]
+          - paragraph [ref=e188]: How evenly distributed are finish times — and what separates each percentile?
+      - generic [ref=e189]:
+        - paragraph [ref=e190]:
+          - text: The fastest 1% finished within a
+          - strong [ref=e191]: 38-minute window
+          - text: "(P1 to P50: 1:21 → 1:59). But the slower half spans"
+          - strong [ref=e192]: 73 minutes
+          - text: "(P50 to P99: 1:59 → 3:11). The interquartile range is 29 minutes — meaning the middle 50% of runners all finish between 1:46 and 2:14. The total range is a staggering"
+          - strong [ref=e193]: 3 hours 22 minutes
+          - text: "from first to last. Put another way: the winner could run the course twice and still nearly beat the last finisher."
+        - generic [ref=e194]:
+          - heading "Finish Time by Percentile" [level=3] [ref=e195]
+          - paragraph [ref=e196]: What time puts you in each percentile of the field. The steeper the curve, the greater the spread.
+        - generic [ref=e198]:
+          - strong [ref=e199]: "Verdict:"
+          - text: Finish times follow a classic right-skewed distribution. The competitive front of the race is tightly packed; the back is long and spread. Each minute faster matters exponentially more the closer you are to the front — dropping from 2:00 to 1:55 jumps you far more positions than 2:30 to 2:25.
+  - generic [ref=e201]:
+    - paragraph [ref=e202]: 2025 vs 2026 COMPARISON
+    - heading "What Changed in a Year?" [level=2] [ref=e203]
+    - paragraph [ref=e204]: Comparing 20,902 finishers in 2025 against 23,645 in 2026 — the field grew 13.1%. But did it get faster or slower?
+    - generic [ref=e205]:
+      - generic [ref=e206]:
+        - generic [ref=e207]: +13.1%
+        - generic [ref=e208]: FIELD GROWTH
+      - generic [ref=e209]:
+        - generic [ref=e210]: +1.6 min
+        - generic [ref=e211]: MEDIAN SLOWER
+      - generic [ref=e212]:
+        - generic [ref=e213]: 5,623
+        - generic [ref=e214]: REPEAT RUNNERS
+      - generic [ref=e215]:
+        - generic [ref=e216]: 17,745
+        - generic [ref=e217]: NEWCOMERS
+    - generic [ref=e218]:
+      - generic [ref=e219]:
+        - generic [ref=e220]: "1"
+        - generic [ref=e221]:
+          - heading "The Field Got Bigger AND Slower" [level=3] [ref=e222]
+          - paragraph [ref=e223]: Does a growing race get faster — or does mass participation dilute the pace?
+      - generic [ref=e224]:
+        - paragraph [ref=e225]:
+          - text: The 2026 Hackney Half attracted
+          - strong [ref=e226]: 2,743 more finishers
+          - text: than 2025 — a 13.1% increase. But the median finish time slowed by
+          - strong [ref=e227]: 1.6 minutes
+          - text: (1:57:00 → 1:58:36). The overlaid distributions show the 2026 curve is wider and shifted slightly right, with the extra volume concentrated in the 2:00–2:30 range. The sharp end barely changed.
+        - generic [ref=e228]:
+          - 'heading "Finish Time Distribution: 2025 vs 2026" [level=3] [ref=e229]'
+          - paragraph [ref=e230]: Overlaid histograms showing how the field shape changed year-over-year.
+        - generic [ref=e232]:
+          - strong [ref=e233]: "Verdict:"
+          - text: The race is growing by attracting mid-pack and back-of-pack runners, not by adding more elite athletes. The front is stable; the field is stretching at the back. This is healthy growth — mass participation events getting more inclusive.
+    - generic [ref=e234]:
+      - generic [ref=e235]:
+        - generic [ref=e236]: "2"
+        - generic [ref=e237]:
+          - heading "The Expanding Tail" [level=3] [ref=e238]
+          - paragraph [ref=e239]: Where exactly in the field did the slowdown occur?
+      - generic [ref=e240]:
+        - paragraph [ref=e241]:
+          - text: "The top 5% of finishers are virtually identical across both years (±0.2 min). But move down the field and the gap widens progressively: P50 is +1.6 min, P75 is +2.7 min, P90 is"
+          - strong [ref=e242]: +4.0 min
+          - text: ", and P99 is"
+          - strong [ref=e243]: +6.6 min slower
+          - text: . The same finish time now places you higher in the field than it did in 2025 — a 1:57 finish beat 50% in 2025 but beats 52% in 2026.
+        - generic [ref=e244]:
+          - 'heading "Percentile Shift: Time Difference by Position in Field" [level=3] [ref=e245]'
+          - paragraph [ref=e246]: How much slower (positive) or faster (negative) each percentile is in 2026 vs 2025.
+        - generic [ref=e248]:
+          - strong [ref=e249]: "Verdict:"
+          - text: The slowdown is entirely a tail phenomenon. If you're in the top 10%, your competitive peer group is unchanged. But from the median backwards, the 2026 field is measurably slower — your 2025 time is worth more positions in 2026.
+    - generic [ref=e250]:
+      - generic [ref=e251]:
+        - generic [ref=e252]: "3"
+        - generic [ref=e253]:
+          - heading "Every Category Slowed Down" [level=3] [ref=e254]
+          - paragraph [ref=e255]: Did runners get slower — or did more casual runners enter each category?
+      - generic [ref=e256]:
+        - paragraph [ref=e257]:
+          - text: "Every major age category is 1–4.5 minutes slower in 2026 than 2025. The biggest shift:"
+          - strong [ref=e258]: M45-49 (+4.5 min)
+          - text: ". The smallest: M25-29 (+0.6 min). This isn't runners ageing or losing fitness in 12 months — it's each category absorbing more first-timers and casual participants. The categories that grew most in size slowed most in median time."
+        - generic [ref=e259]:
+          - heading "Median Time Shift by Category (2026 minus 2025)" [level=3] [ref=e260]
+          - paragraph [ref=e261]: Positive values mean the category was slower in 2026. Bars coloured by gender.
+        - generic [ref=e263]:
+          - strong [ref=e264]: "Verdict:"
+          - text: "This is dilution, not decline. When a race grows 13%, the new entrants are predominantly mid-to-back-of-pack. The result: every category's median drifts slower, even though no individual runner necessarily got worse."
+    - generic [ref=e265]:
+      - generic [ref=e266]:
+        - generic [ref=e267]: "4"
+        - generic [ref=e268]:
+          - 'heading "Return Runners: A Coin Flip" [level=3] [ref=e269]'
+          - paragraph [ref=e270]: Of those who ran both years, did they improve?
+      - generic [ref=e271]:
+        - paragraph [ref=e272]:
+          - text: "5,623 runners completed both the 2025 and 2026 races. The results are almost perfectly split:"
+          - strong [ref=e273]: 49.1% improved
+          - text: ", 50.9% ran slower. The median change was just"
+          - strong [ref=e274]: +0.2 minutes
+          - text: "— essentially zero. But the variance is enormous: 10% of returners improved by 16+ minutes, while another 10% were 18+ minutes slower. Day-to-day performance is far more variable than most runners expect."
+        - generic [ref=e275]:
+          - heading "Year-over-Year Time Change (Repeat Runners)" [level=3] [ref=e276]
+          - paragraph [ref=e277]: Distribution of time changes. Negative = improved, positive = slower. Most cluster near zero.
+        - generic [ref=e279]:
+          - strong [ref=e280]: "Verdict:"
+          - text: Running the same race twice is essentially a coin flip on whether you'll be faster. The median runner barely changes, but big swings (±15 min) are surprisingly common. Weather, training, life stress, and race-day execution dominate year-over-year variation.
+    - generic [ref=e281]:
+      - generic [ref=e282]:
+        - generic [ref=e283]: "5"
+        - generic [ref=e284]:
+          - heading "The Newcomer Effect" [level=3] [ref=e285]
+          - paragraph [ref=e286]: Where in the field do first-time Hackney runners slot in versus returners?
+      - generic [ref=e287]:
+        - paragraph [ref=e288]:
+          - text: Of the 23,645 finishers in 2026,
+          - strong [ref=e289]: 17,745 are newcomers
+          - text: "(not matched in 2025) and 5,900 are returners. Newcomers have a broader, slightly slower distribution — their curve peaks later and has a longer tail. Returners are concentrated in the 1:40–2:10 range with a tighter, faster distribution. The difference in medians: returners finish ~3 minutes ahead on average."
+        - generic [ref=e290]:
+          - 'heading "Newcomers vs Returners: 2026 Distribution" [level=3] [ref=e291]'
+          - paragraph [ref=e292]: Normalised distributions — where each group sits in the field.
+        - generic [ref=e294]:
+          - strong [ref=e295]: "Verdict:"
+          - text: Returners are faster — but only modestly. The real story is that the race's growth is fuelled by newcomers filling out the 2:00–3:00 range. Race experience provides a small but measurable edge, likely from pacing knowledge and course familiarity rather than raw fitness.
+  - generic [ref=e297]:
+    - paragraph [ref=e298]: FIND YOUR RESULT
+    - heading "Did You Run Hackney?" [level=2] [ref=e299]
+    - paragraph [ref=e300]: Search for a name to see their result and how they compared to the field.
+    - textbox "Search by name..." [ref=e302]
+  - contentinfo [ref=e303]:
+    - generic [ref=e304]:
+      - paragraph [ref=e305]: Hackney Half Marathon 2026 · Data Analysis Dashboard
+      - paragraph [ref=e306]: Built with Chart.js · Vanilla HTML/CSS/JS

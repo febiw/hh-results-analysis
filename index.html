@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackney Half Marathon 2026 · Race Analytics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-brand">Hackney Half 2026</a>
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#distribution">Distribution</a>
+                <a href="#gender">Gender</a>
+                <a href="#categories">Categories</a>
+                <a href="#clubs">Clubs</a>
+                <a href="#insights">Insights</a>
+                <a href="#yoy">2025 vs 2026</a>
+                <a href="#search">Search</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="section hero">
+        <div class="container">
+            <p class="hero-label">DATA ANALYSIS · HACKNEY HALF MARATHON · 18 MAY 2026</p>
+            <h1 class="hero-title">23,645 Finishers.<br>One Race. Every Insight.</h1>
+            <p class="hero-subtitle">A complete statistical breakdown of the 2026 Hackney Half Marathon — finish times, gender splits, age categories, and pace distributions, all visualised.</p>
+            <div class="stat-cards">
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-finishers">23,645</span>
+                    <span class="stat-label">FINISHERS</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-median">—</span>
+                    <span class="stat-label">MEDIAN FINISH</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-male">12,209</span>
+                    <span class="stat-label">MALE</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-female">11,166</span>
+                    <span class="stat-label">FEMALE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <p class="section-label">KEY STATISTICS</p>
+            <h2 class="section-title">Race Overview</h2>
+            <p class="section-desc">High-level numbers from the 2026 Hackney Half Marathon.</p>
+            <div class="stat-cards stat-cards-wide">
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-winner">—</span>
+                    <span class="stat-label">WINNING TIME</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-avg-pace">—</span>
+                    <span class="stat-label">MEDIAN PACE</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-slowest">—</span>
+                    <span class="stat-label">LAST FINISHER</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-clubs">—</span>
+                    <span class="stat-label">CLUBS REPRESENTED</span>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">Cumulative Finishers Over Time</h3>
+                <p class="chart-desc">How the field crossed the finish line — showing cumulative finisher count by chip time.</p>
+                <canvas id="chart-cumulative"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Distribution Section -->
+    <section id="distribution" class="section">
+        <div class="container">
+            <p class="section-label">FINISH TIME DISTRIBUTION</p>
+            <h2 class="section-title">How Fast Did People Run?</h2>
+            <p class="section-desc">The distribution of finish times across the entire field, grouped into 5-minute bins.</p>
+            <div class="chart-container">
+                <h3 class="chart-title">Finish Time Distribution</h3>
+                <p class="chart-desc">Hover any bar for exact count. The peak shows where most runners finished.</p>
+                <canvas id="chart-distribution"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">Pace Distribution (min/km)</h3>
+                <p class="chart-desc">Average pace distribution across all finishers.</p>
+                <canvas id="chart-pace"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gender Section -->
+    <section id="gender" class="section">
+        <div class="container">
+            <p class="section-label">GENDER ANALYSIS</p>
+            <h2 class="section-title">Men vs Women</h2>
+            <p class="section-desc">Comparing finish time distributions and key statistics across genders.</p>
+            <div class="stat-cards">
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-male-median">—</span>
+                    <span class="stat-label">MALE MEDIAN</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-female-median">—</span>
+                    <span class="stat-label">FEMALE MEDIAN</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-gender-gap">—</span>
+                    <span class="stat-label">MEDIAN GAP</span>
+                </div>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">Finish Time by Gender</h3>
+                <p class="chart-desc">Overlaid distributions showing the difference in finish times between men and women.</p>
+                <canvas id="chart-gender"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section">
+        <div class="container">
+            <p class="section-label">AGE CATEGORY BREAKDOWN</p>
+            <h2 class="section-title">Performance by Age Group</h2>
+            <p class="section-desc">Median finish times and runner counts across all age categories.</p>
+            <div class="chart-container">
+                <h3 class="chart-title">Median Finish Time by Category</h3>
+                <p class="chart-desc">How median performance varies across age groups for men and women.</p>
+                <canvas id="chart-categories"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">Runners per Category</h3>
+                <p class="chart-desc">Field size by age group and gender.</p>
+                <canvas id="chart-category-count"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clubs Section -->
+    <section id="clubs" class="section">
+        <div class="container">
+            <p class="section-label">CLUB PERFORMANCE</p>
+            <h2 class="section-title">Top Running Clubs</h2>
+            <p class="section-desc">The fastest clubs by median finish time (minimum 5 runners) and largest club turnouts.</p>
+            <div class="chart-container">
+                <h3 class="chart-title">Fastest Clubs (min 5 runners)</h3>
+                <p class="chart-desc">Top 20 clubs ranked by median chip time.</p>
+                <canvas id="chart-clubs-fast"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3 class="chart-title">Largest Clubs by Turnout</h3>
+                <p class="chart-desc">Top 20 clubs by number of finishers.</p>
+                <canvas id="chart-clubs-big"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section id="insights" class="section">
+        <div class="container">
+            <p class="section-label">STATISTICAL NARRATIVES</p>
+            <h2 class="section-title">Five Stories in the Data</h2>
+            <p class="section-desc">Beyond the headline numbers — what patterns emerge when you dig deeper into 23,645 finish times?</p>
+
+            <!-- Narrative 1: Round Number Effect -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">1</span>
+                    <div>
+                        <h3 class="narrative-title">The Round Number Effect</h3>
+                        <p class="narrative-question">Do runners push harder to beat psychological time barriers?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">At the 2:00:00 mark, <strong>22% more runners</strong> finish in the 2 minutes before than the 2 minutes after. At 2:30:00, the effect is even stronger — <strong>42% more</strong> squeeze under. This is the classic "round number" phenomenon: runners set mental targets at clean time barriers and dig deep to beat them. The effect is negligible at 1:45 (ratio 1.00) suggesting that barrier isn't psychologically salient for most.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Runners Just Under vs Just Over Time Barriers</h3>
+                        <p class="chart-desc">For each barrier, count of runners finishing within 2 minutes before vs after. Ratio >1 means more runners push through.</p>
+                        <canvas id="chart-round-numbers"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> The 2-hour and 2:30 barriers are real psychological targets. Runners demonstrably push harder to finish under them — a behavioural effect visible in the raw data.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative 2: Peak Performance Age -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">2</span>
+                    <div>
+                        <h3 class="narrative-title">When Do Runners Peak?</h3>
+                        <p class="narrative-question">At what age are half marathon runners fastest — and how quickly does performance decline?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">Male runners hit peak median performance in the <strong>17-19 age group</strong> (1:47:36), with the large-sample peak at 25-29 (1:48:42). Women peak later — the <strong>30-34 bracket</strong> (2:04:54) just edges out 25-29 (2:05:12). After peak, the decline is gradual: roughly <strong>2-3 minutes per 5-year age band</strong> until 55+, when the curve steepens. The data suggests women maintain performance slightly longer into middle age.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Performance Curve by Age</h3>
+                        <p class="chart-desc">Median finish time by age group. Lower is faster. Line chart shows the age-performance trajectory.</p>
+                        <canvas id="chart-age-curve"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> Peak running age is 25-34 for both genders in this dataset. The performance decline is linear and modest (~2 min per 5 years) until the late 50s, then accelerates. Running is genuinely a lifelong sport.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative 3: Club Effect -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">3</span>
+                    <div>
+                        <h3 class="narrative-title">The Club Advantage — Real or Overstated?</h3>
+                        <p class="narrative-question">Do running club members significantly outperform unattached runners?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">Club runners (n=3,404) have a median of <strong>1:57:18</strong> vs <strong>1:58:48</strong> for unattached runners (n=20,241) — a gap of just <strong>1.5 minutes</strong>. However, this masks a bimodal effect: club runners are overrepresented in both the fastest 10% AND the middle of the pack. The real advantage shows at the tails — the top 10% of club runners are substantially faster than the top 10% of unattached runners.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Club vs Unattached — Distribution Comparison</h3>
+                        <p class="chart-desc">Normalised finish time distributions showing where club runners concentrate versus the unattached field.</p>
+                        <canvas id="chart-club-effect"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> The headline "club advantage" is a modest 1.5 minutes — less than most would expect. Club membership correlates with faster times at the sharp end, but for the average runner, joining a club alone won't transform your finish time. The benefit is likely in training structure and consistency rather than race-day magic.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative 4: Gender Participation Flip -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">4</span>
+                    <div>
+                        <h3 class="narrative-title">The Gender Participation Flip</h3>
+                        <p class="narrative-question">Women outnumber men overall — but where exactly does the balance shift?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">In the 20-24 age group, <strong>61.3% of runners are women</strong>. In 25-29, it's still 56.6% female. But from 30-34 onwards, men dominate — and the gap widens with age (only 25% female in 65-69). There's a clear <strong>crossover at age 30</strong>. This mirrors broader participation trends: younger women are embracing distance running at higher rates than ever, while older cohorts still reflect historical participation patterns.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Female Participation Rate by Age Group</h3>
+                        <p class="chart-desc">Percentage of runners who are female in each age category. The 50% line marks gender parity.</p>
+                        <canvas id="chart-gender-participation"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> Running is becoming a women's sport for the under-30s. The dramatic 61% female participation rate in 20-24 year olds suggests the gender gap in distance running is not just closing — it has already reversed for younger generations.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative 5: Finishing Time Inequality -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">5</span>
+                    <div>
+                        <h3 class="narrative-title">The Inequality of Finishing Times</h3>
+                        <p class="narrative-question">How evenly distributed are finish times — and what separates each percentile?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">The fastest 1% finished within a <strong>38-minute window</strong> (P1 to P50: 1:21 → 1:59). But the slower half spans <strong>73 minutes</strong> (P50 to P99: 1:59 → 3:11). The interquartile range is 29 minutes — meaning the middle 50% of runners all finish between 1:46 and 2:14. The total range is a staggering <strong>3 hours 22 minutes</strong> from first to last. Put another way: the winner could run the course twice and still nearly beat the last finisher.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Finish Time by Percentile</h3>
+                        <p class="chart-desc">What time puts you in each percentile of the field. The steeper the curve, the greater the spread.</p>
+                        <canvas id="chart-percentiles"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> Finish times follow a classic right-skewed distribution. The competitive front of the race is tightly packed; the back is long and spread. Each minute faster matters exponentially more the closer you are to the front — dropping from 2:00 to 1:55 jumps you far more positions than 2:30 to 2:25.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Year-over-Year Section -->
+    <section id="yoy" class="section">
+        <div class="container">
+            <p class="section-label">2025 vs 2026 COMPARISON</p>
+            <h2 class="section-title">What Changed in a Year?</h2>
+            <p class="section-desc">Comparing 20,902 finishers in 2025 against 23,645 in 2026 — the field grew 13.1%. But did it get faster or slower?</p>
+
+            <div class="stat-cards stat-cards-wide">
+                <div class="stat-card">
+                    <span class="stat-value" id="yoy-growth">+13.1%</span>
+                    <span class="stat-label">FIELD GROWTH</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="yoy-median-shift">+1.6 min</span>
+                    <span class="stat-label">MEDIAN SLOWER</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="yoy-repeats">5,623</span>
+                    <span class="stat-label">REPEAT RUNNERS</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="yoy-newcomers">17,745</span>
+                    <span class="stat-label">NEWCOMERS</span>
+                </div>
+            </div>
+
+            <!-- YoY Narrative 1: Field Got Bigger AND Slower -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">1</span>
+                    <div>
+                        <h3 class="narrative-title">The Field Got Bigger AND Slower</h3>
+                        <p class="narrative-question">Does a growing race get faster — or does mass participation dilute the pace?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">The 2026 Hackney Half attracted <strong>2,743 more finishers</strong> than 2025 — a 13.1% increase. But the median finish time slowed by <strong>1.6 minutes</strong> (1:57:00 → 1:58:36). The overlaid distributions show the 2026 curve is wider and shifted slightly right, with the extra volume concentrated in the 2:00–2:30 range. The sharp end barely changed.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Finish Time Distribution: 2025 vs 2026</h3>
+                        <p class="chart-desc">Overlaid histograms showing how the field shape changed year-over-year.</p>
+                        <canvas id="chart-yoy-distribution"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> The race is growing by attracting mid-pack and back-of-pack runners, not by adding more elite athletes. The front is stable; the field is stretching at the back. This is healthy growth — mass participation events getting more inclusive.
+                    </div>
+                </div>
+            </div>
+
+            <!-- YoY Narrative 2: The Expanding Tail -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">2</span>
+                    <div>
+                        <h3 class="narrative-title">The Expanding Tail</h3>
+                        <p class="narrative-question">Where exactly in the field did the slowdown occur?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">The top 5% of finishers are virtually identical across both years (±0.2 min). But move down the field and the gap widens progressively: P50 is +1.6 min, P75 is +2.7 min, P90 is <strong>+4.0 min</strong>, and P99 is <strong>+6.6 min slower</strong>. The same finish time now places you higher in the field than it did in 2025 — a 1:57 finish beat 50% in 2025 but beats 52% in 2026.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Percentile Shift: Time Difference by Position in Field</h3>
+                        <p class="chart-desc">How much slower (positive) or faster (negative) each percentile is in 2026 vs 2025.</p>
+                        <canvas id="chart-yoy-percentiles"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> The slowdown is entirely a tail phenomenon. If you're in the top 10%, your competitive peer group is unchanged. But from the median backwards, the 2026 field is measurably slower — your 2025 time is worth more positions in 2026.
+                    </div>
+                </div>
+            </div>
+
+            <!-- YoY Narrative 3: Category Slowdown -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">3</span>
+                    <div>
+                        <h3 class="narrative-title">Every Category Slowed Down</h3>
+                        <p class="narrative-question">Did runners get slower — or did more casual runners enter each category?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">Every major age category is 1–4.5 minutes slower in 2026 than 2025. The biggest shift: <strong>M45-49 (+4.5 min)</strong>. The smallest: M25-29 (+0.6 min). This isn't runners ageing or losing fitness in 12 months — it's each category absorbing more first-timers and casual participants. The categories that grew most in size slowed most in median time.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Median Time Shift by Category (2026 minus 2025)</h3>
+                        <p class="chart-desc">Positive values mean the category was slower in 2026. Bars coloured by gender.</p>
+                        <canvas id="chart-yoy-categories"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> This is dilution, not decline. When a race grows 13%, the new entrants are predominantly mid-to-back-of-pack. The result: every category's median drifts slower, even though no individual runner necessarily got worse.
+                    </div>
+                </div>
+            </div>
+
+            <!-- YoY Narrative 4: Repeat Runners Coin Flip -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">4</span>
+                    <div>
+                        <h3 class="narrative-title">Return Runners: A Coin Flip</h3>
+                        <p class="narrative-question">Of those who ran both years, did they improve?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">5,623 runners completed both the 2025 and 2026 races. The results are almost perfectly split: <strong>49.1% improved</strong>, 50.9% ran slower. The median change was just <strong>+0.2 minutes</strong> — essentially zero. But the variance is enormous: 10% of returners improved by 16+ minutes, while another 10% were 18+ minutes slower. Day-to-day performance is far more variable than most runners expect.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Year-over-Year Time Change (Repeat Runners)</h3>
+                        <p class="chart-desc">Distribution of time changes. Negative = improved, positive = slower. Most cluster near zero.</p>
+                        <canvas id="chart-yoy-improvements"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> Running the same race twice is essentially a coin flip on whether you'll be faster. The median runner barely changes, but big swings (±15 min) are surprisingly common. Weather, training, life stress, and race-day execution dominate year-over-year variation.
+                    </div>
+                </div>
+            </div>
+
+            <!-- YoY Narrative 5: Newcomer Effect -->
+            <div class="narrative-block">
+                <div class="narrative-header">
+                    <span class="narrative-number">5</span>
+                    <div>
+                        <h3 class="narrative-title">The Newcomer Effect</h3>
+                        <p class="narrative-question">Where in the field do first-time Hackney runners slot in versus returners?</p>
+                    </div>
+                </div>
+                <div class="narrative-content">
+                    <p class="narrative-text">Of the 23,645 finishers in 2026, <strong>17,745 are newcomers</strong> (not matched in 2025) and 5,900 are returners. Newcomers have a broader, slightly slower distribution — their curve peaks later and has a longer tail. Returners are concentrated in the 1:40–2:10 range with a tighter, faster distribution. The difference in medians: returners finish ~3 minutes ahead on average.</p>
+                    <div class="chart-container">
+                        <h3 class="chart-title">Newcomers vs Returners: 2026 Distribution</h3>
+                        <p class="chart-desc">Normalised distributions — where each group sits in the field.</p>
+                        <canvas id="chart-yoy-newcomers"></canvas>
+                    </div>
+                    <div class="narrative-verdict">
+                        <strong>Verdict:</strong> Returners are faster — but only modestly. The real story is that the race's growth is fuelled by newcomers filling out the 2:00–3:00 range. Race experience provides a small but measurable edge, likely from pacing knowledge and course familiarity rather than raw fitness.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section id="search" class="section">
+        <div class="container">
+            <p class="section-label">FIND YOUR RESULT</p>
+            <h2 class="section-title">Did You Run Hackney?</h2>
+            <p class="section-desc">Search for a name to see their result and how they compared to the field.</p>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search by name..." autocomplete="off">
+                <div id="search-results" class="search-results"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Hackney Half Marathon 2026 · Data Analysis Dashboard</p>
+            <p class="footer-sub">Built with Chart.js · Vanilla HTML/CSS/JS</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
